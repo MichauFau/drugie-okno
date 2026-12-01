@@ -37,6 +37,24 @@
             <Ellipse Width="10" Height="10" Fill="#FFB6C1" Opacity="0.25" HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="0,0,90,60"/>
         </Panel>
 
+        <!-- Efekt rozjaśnienia tła po uruchomieniu -->
+        <Border Background="Black" IsHitTestVisible="False">
+            <Border.Styles>
+                <Style Selector="Border">
+                    <Style.Animations>
+                        <Animation Duration="0:0:1.5" Easing="CubicEaseOut" FillMode="Forward">
+                            <KeyFrame Cue="0%">
+                                <Setter Property="Opacity" Value="1"/>
+                            </KeyFrame>
+                            <KeyFrame Cue="100%">
+                                <Setter Property="Opacity" Value="0"/>
+                            </KeyFrame>
+                        </Animation>
+                    </Style.Animations>
+                </Style>
+            </Border.Styles>
+        </Border>
+
         <!-- Napis Mumin zamykający program po kliknięciu -->
     <Button Command="{Binding $parent[Window].Close}"
             Background="Transparent"
