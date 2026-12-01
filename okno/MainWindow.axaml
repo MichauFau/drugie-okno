@@ -57,6 +57,7 @@
 
         <!-- Napis Mumin zamykający program po kliknięciu -->
     <Button Command="{Binding $parent[Window].Close}"
+            PointerEntered="OnMuminPointerEntered"
             Background="Transparent"
             BorderThickness="0"
             Padding="0"
@@ -71,13 +72,13 @@
                 <Setter Property="Background" Value="Transparent"/>
             </Style>
             <Style Selector="Button:pointerover TextBlock">
-                <Setter Property="Foreground" Value="#FFFFB6C1"/>
                 <Setter Property="Effect">
                     <DropShadowEffect Color="#FFFF69B4" BlurRadius="25" OffsetX="0" OffsetY="0"/>
                 </Setter>
             </Style>
         </Button.Styles>
-        <TextBlock Text="Mumin"
+        <TextBlock x:Name="MuminText"
+                   Text="Mumin"
                    FontFamily="Segoe Script, Segoe Print, cursive"
                    FontSize="64"
                    FontWeight="Bold"
