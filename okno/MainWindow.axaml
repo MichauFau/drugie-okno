@@ -121,5 +121,15 @@
             </TextBlock.Styles>
         </TextBlock>
     </Button>
+
+        <!-- Informacja o wersji programu w prawym dolnym rogu -->
+        <TextBlock Text="v1.0.0"
+                   FontSize="14"
+                   Foreground="White"
+                   Opacity="0.6"
+                   HorizontalAlignment="Right"
+                   VerticalAlignment="Bottom"
+                   Margin="0,0,20,16"
+                   IsHitTestVisible="False"/>
     </Grid>
 </Window>
