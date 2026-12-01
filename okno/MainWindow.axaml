@@ -43,6 +43,7 @@
                    FontSize="64"
                    FontWeight="Bold"
                    Foreground="White"
+                   Cursor="Hand"
                    Opacity="0"
                    RenderTransformOrigin="0.5,0.5">
             <TextBlock.RenderTransform>
