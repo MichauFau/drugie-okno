@@ -49,6 +49,9 @@
             <TextBlock.RenderTransform>
                 <ScaleTransform ScaleX="1" ScaleY="1"/>
             </TextBlock.RenderTransform>
+            <TextBlock.Effect>
+                <DropShadowEffect Color="Black" BlurRadius="12" OffsetX="4" OffsetY="4" Opacity="0.7"/>
+            </TextBlock.Effect>
             <TextBlock.Styles>
                 <Style Selector="TextBlock">
                     <Style.Animations>
