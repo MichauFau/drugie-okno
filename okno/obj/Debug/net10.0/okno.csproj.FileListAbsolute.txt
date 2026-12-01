@@ -90,3 +90,4 @@ C:\Users\Michał Iwan\Documents\drugie-okno\okno\obj\Debug\net10.0\refint\okno.d
 C:\Users\Michał Iwan\Documents\drugie-okno\okno\obj\Debug\net10.0\okno.pdb
 C:\Users\Michał Iwan\Documents\drugie-okno\okno\obj\Debug\net10.0\okno.genruntimeconfig.cache
 C:\Users\Michał Iwan\Documents\drugie-okno\okno\obj\Debug\net10.0\ref\okno.dll
+C:\Users\Michał Iwan\Documents\drugie-okno\okno\bin\Debug\net10.0\okno.runtimeconfig.dev.json
