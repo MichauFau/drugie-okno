@@ -31,6 +31,12 @@
             <Style Selector="Button:pressed /template/ ContentPresenter#PART_ContentPresenter">
                 <Setter Property="Background" Value="Transparent"/>
             </Style>
+            <Style Selector="Button:pointerover TextBlock">
+                <Setter Property="Foreground" Value="#FFFFB6C1"/>
+                <Setter Property="Effect">
+                    <DropShadowEffect Color="#FFFF69B4" BlurRadius="25" OffsetX="0" OffsetY="0"/>
+                </Setter>
+            </Style>
         </Button.Styles>
         <TextBlock Text="Mumin"
                    FontFamily="Segoe Script, Segoe Print, cursive"
